@@ -185,6 +185,12 @@ export default function Home() {
           >
             Dashboard
           </button>
+          <button 
+            onClick={() => scrollToPercent(0.98)} 
+            className={`hover:text-white transition-colors uppercase ${activeStage === "cta" ? "text-med-cyan font-semibold" : ""}`}
+          >
+            Contact
+          </button>
         </div>
 
         {/* Right CTA */}
@@ -525,6 +531,33 @@ export default function Home() {
                   <FileText className="w-4 h-4 text-med-cyan" />
                   Read Whitepaper
                 </button>
+              </div>
+
+              {/* Contact Details & Email ID */}
+              <div className="mt-12 flex flex-col md:flex-row items-center justify-center gap-6 text-xs font-mono text-white/40">
+                <div className="flex items-center gap-2">
+                  <span className="text-med-cyan">Email:</span>
+                  <a href="mailto:uruk.health.care@gmail.com" className="text-white hover:text-med-cyan transition-colors underline decoration-med-cyan/30">
+                    uruk.health.care@gmail.com
+                  </a>
+                </div>
+                <div className="hidden md:block text-white/10">|</div>
+                <div className="flex items-center gap-2">
+                  <span className="text-med-cyan">WhatsApp:</span>
+                  <a href="https://wa.me/9109475522" target="_blank" rel="noopener noreferrer" className="text-white hover:text-med-cyan transition-colors underline decoration-med-cyan/30">
+                    +91 91094 75522
+                  </a>
+                </div>
+                <div className="hidden md:block text-white/10">|</div>
+                <div className="flex items-center gap-2">
+                  <span className="text-med-cyan">Global Sync Line:</span>
+                  <span className="text-white">+1 (800) 555-SYNC</span>
+                </div>
+                <div className="hidden md:block text-white/10">|</div>
+                <div className="flex items-center gap-2">
+                  <span className="text-med-cyan">HQ:</span>
+                  <span className="text-white">San Francisco, CA</span>
+                </div>
               </div>
             </div>
 
